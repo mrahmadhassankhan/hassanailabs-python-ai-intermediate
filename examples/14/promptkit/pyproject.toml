@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "promptkit"
+version = "0.1.0"
+description = "Reusable prompts for AI apps, with a small command-line tool."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+api = ["httpx>=0.28"]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[project.scripts]
+promptkit = "promptkit.cli:main"

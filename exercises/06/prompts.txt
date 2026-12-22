@@ -1,0 +1,6 @@
+# prompts for the evaluation run
+Summarise this email in one sentence.
+
+   Translate "good morning" into French.
+# Classify the ticket below.
+List three uses of embeddings.

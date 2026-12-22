@@ -1,0 +1,13 @@
+id,created,customer,text
+T01,2026-12-01,Ali,My card was charged twice for the same course
+T02,2026-12-01,Sara,Where is my parcel? It is three days late
+T03,2026-12-02,Omar,I cannot log in after changing my password
+T04,2026-12-02,Hina,Can you send me the invoice for November?
+T05,2026-12-03,Bilal,Do you have a course on Rust?
+T06,2026-12-03,Ayesha,The delivery came but the box was open
+T07,2026-12-04,Usman,
+T08,2026-12-04,Zara,Please change the email address on my account
+T02,2026-12-01,Sara,Where is my parcel? It is three days late
+T09,2026-12-05,Kamran,I want a refund for the course I did not start
+T10,2026-12-05,Nida,  Thanks for the quick help yesterday!  
+T11,2026-12-06,Faisal,Track my order please [practice:busy-1]

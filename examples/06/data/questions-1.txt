@@ -1,0 +1,4 @@
+# questions for the support bot
+Where is my order?
+
+How do I reset my password?

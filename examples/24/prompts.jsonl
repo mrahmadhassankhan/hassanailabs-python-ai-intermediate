@@ -1,0 +1,8 @@
+{"id": "t1", "prompt": "Labels: billing, shipping, account, other\nMessage: I was charged twice for one order", "expected": "billing"}
+{"id": "t2", "prompt": "Labels: billing, shipping, account, other\nMessage: My parcel has not arrived yet", "expected": "shipping"}
+{"id": "t3", "prompt": "Labels: billing, shipping, account, other\nMessage: I forgot my password [practice:busy-2]", "expected": "account"}
+{"id": "t4", "prompt": "Labels: billing, shipping, account, other\nMessage: Do you sell gift cards?", "expected": "other"}
+{"id": "t5", "prompt": "Labels: billing, shipping, account, other\nMessage: Refund my money please [practice:slow-0.5]", "expected": "billing"}
+{"id": "t6", "prompt": "Labels: billing, shipping, account, other\nMessage: Where can I track the delivery? [practice:error-500]", "expected": "shipping"}
+{"id": "t7", "prompt": "Labels: billing, shipping, account, other\nMessage: I cannot log in to my account", "expected": "account"}
+{"id": "t8", "prompt": "Labels: billing, shipping, account, other\nMessage: The parcel came late and the price was wrong", "expected": "billing"}
